@@ -1,4 +1,4 @@
-package org.example.designpattern
+package org.example.designpattern.factoryMethod
 
 // Implementação concreta do diálogo para Windows.
 class WindowsDialog : Dialog() {

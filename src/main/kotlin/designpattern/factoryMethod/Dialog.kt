@@ -1,4 +1,4 @@
-package org.example.designpattern
+package org.example.designpattern.factoryMethod
 
 // Classe base do padrão Factory Method.
 // A lógica principal da interface é definida aqui,
