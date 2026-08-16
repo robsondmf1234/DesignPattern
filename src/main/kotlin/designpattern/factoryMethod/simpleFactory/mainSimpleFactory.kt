@@ -1,6 +1,7 @@
 package org.example.designpattern.factoryMethod.simpleFactory
 
-
+// Exemplo de uso do padrão Simple Factory.
+// O cliente solicita um botão por tipo e a fábrica decide qual classe instanciar.
 fun main() {
     val factory = ButtonFactory()
 
